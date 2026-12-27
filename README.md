@@ -20,3 +20,6 @@ This is my first website deployment project, created as part of my AWS cloud lea
 
 ## Current Status
 Website source code uploaded to GitHub. AWS deployment is pending.
+
+## Live Website
+https://dhanushas496.github.io/AWS-Website-Project/
